@@ -1,0 +1,5 @@
+segment,active_customers,churned_customers,active_mrr_inr,active_arpu_inr,mar26_monthly_churn_pct,clv_70pct_gm_inr,churned_arpu_inr,mrr_lost_to_churn_inr
+Enterprise,1224,166,4912691,4013.64,1.05,267339.0,2161.81,358860
+Premium,7199,1283,5862806,814.39,0.92,61806.0,893.59,1146480
+Value,4921,1275,1978787,402.11,1.26,22259.0,435.58,555360
+Mass,2150,782,538850,250.63,2.49,7034.0,247.98,193918

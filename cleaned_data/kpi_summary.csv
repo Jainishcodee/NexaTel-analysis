@@ -1,0 +1,12 @@
+KPI,Value,Numeric_Value,Target,Status
+1. Customer Churn Rate (Mar 2026 Monthly),1.26%,1.26,< 2.10% monthly,On Target (Watch Mass 2.49%)
+1b. Cumulative Base Churn Rate,18.45%,18.45,Benchmark,"Alert (3,506 lost)"
+2. Customer Retention Rate (Mar 2026 Monthly),98.74%,98.74,> 97.90% monthly,On Target (Declining Trend)
+3. ARPU (Active Customer Primary Plan),Rs.857.95,857.95,Maximize,Sub ARPU Rs.954.65
+"4. Customer Lifetime Value (Blended, 70% GM)","Rs.47,664",47664.0,Premium >> Mass,Premium Rs.61.8k vs Mass Rs.7.0k
+5. Revenue Lost to Churn (Cumulative MRR),"Rs.2,254,618/mo",2254618.0,Minimize,"Mar-26 Lost: Rs.122,854/mo"
+6. Monthly Recurring Revenue (Active Subs),"Rs.15,031,009",15031009.0,Grow,"Primary-Plan MRR: Rs.13,293,134"
+7. First Contact Resolution (All / Resolved),40.41% / 70.22%,40.41,> 78.00%,Below Target
+8. Avg Ticket Resolution Time,16.04 hrs,16.04,< 24.00 hrs,Meets Target (42.5% still open)
+9. Contract Renewal Rate (Postpaid & Fiber),76.52%,76.52,> 88.00%,Below Target (All: 80.10%)
+10. Avg Customer Tenure (Active Base),87.08 months,87.08,Rising,Median: 90 months
